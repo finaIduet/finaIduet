@@ -6,4 +6,3 @@
          <p align=center> ㅤreacted "❓" to your message <a href="https://github.com/eIeventh">@eIeventh</a>
                <p align=left> ㅤ
                               <p align=left> ㅤ
-               <p align=left> ㅤ
