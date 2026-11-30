@@ -8,6 +8,6 @@
    </tr>
 </table>
          <p align=center>ㅤ<b>rei</b>ㅤorㅤnagi
-            <p align=center>ㅤprns.cc 🌲 新book
+            <p align=center>ㅤ<a href="https://prns.cc/rjntx">prns.cc</a>ㅤ<a href="https://colormytree.me/2026/01JE3JB71NF0HKFD6MNNFC72BK">🌲</a>ㅤ<a href="https://frustration.atabook.org/">新book</a>
 </div>
 ㅤ
